@@ -1,0 +1,6 @@
+{
+  "name": "Retro Space Shooter Launcher",
+  "description": "A gorgeous retro 3D Cookie Run style endless runner featuring double jumping, sliding, punch combat, and procedurally generated obstacles, coins, and colorful beans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
